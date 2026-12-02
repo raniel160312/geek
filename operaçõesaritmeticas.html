@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>tipos de dados</title>
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/css/bootstrap.min.css" integrity="sha384-Vkoo8x4CGsO3+Hhxv8T/Q5PaXtkKtu6ug5TOeNV6gBiFeWPGFN9MuhOf23Q9Ifjh" crossorigin="anonymous">
+    <style  type="text/css">
+        button {
+            padding: 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="row">
+            <div class="form-group col-4">
+                <input class="form-control text-center" id="operando1" type="number">
+            </div>
+            <div class="form-group col-2">
+                <input class="form-control text-center" id="simbolo" disabled>
+            </div>
+            <div class="form-group col-4">
+                <input class="form-control text-center" id="operando2" type="number">
+            </div>
+            <div class="form-group col-2">
+                <input class="form-control text-center" id="resultado" type="number" disabled>
+            </div>
+        </div>
+        
+        <div class="row ">
+            <button type="button" class="btn btn-primary col-3" onclick="somar()" id="somar">+</button>
+            <button type="button" class="btn btn-secondary col-3" onclick="subtrair()" id="subtrair">-</button>
+            <button type="button" class="btn btn-primary col-3" onclick="dividir()" id="dividir">/</button>
+            <button type="button" class="btn btn-secondary col-3" onclick="multiplicar()" id="multiplicar">*</button>
+        </div>
+    </div>
+</body>
+
+<script type="text/javascript">
+    const simboloSoma= "+";
+    const simboloSubtracao= "-";
+    const simboloDivisao= "/";
+    const simboloMultiplicacao= "*";
+
+    var resultado = 0;
+
+    const elementoSimbolo = document.getElementById("simbolo");
+    const elementoResultado = document.getElementById("resultado");
+
+    function somar() {
+        resultado = parseInt(document.getElementById('operando1').value) + parseInt(document.getElementById('operando2').value);
+        elementoSimbolo.value = simboloSoma;
+        elementoResultado.value = resultado;
+    }
+</script>
+</html>    
