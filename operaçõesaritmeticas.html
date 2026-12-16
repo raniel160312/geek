@@ -51,5 +51,23 @@
         elementoSimbolo.value = simboloSoma;
         elementoResultado.value = resultado;
     }
+
+    function subtrair() {
+        resultado = parseInt(document.getElementById('operando1').value) - parseInt(document.getElementById('operando2').value);
+        elementoSimbolo.value = simboloSubtracao;
+        elementoResultado.value = resultado;
+    }
+
+    function dividir() {
+        resultado = parseInt(document.getElementById('operando1').value) / parseInt(document.getElementById('operando2').value);
+        elementoSimbolo.value = simboloDivisao;
+        elementoResultado.value = resultado;
+    }
+
+    function multiplicar() {
+        resultado = parseInt(document.getElementById('operando1').value) * parseInt(document.getElementById('operando2').value);
+        elementoSimbolo.value = simboloMultiplicacao;
+        elementoResultado.value = resultado;
+    }
 </script>
 </html>    
